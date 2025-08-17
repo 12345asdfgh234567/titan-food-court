@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>muttonbiriyani</title>
+  <style>
+    body {
+      background-color: rgb(160, 231, 254);
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+    img {
+      display: block;
+      margin: 0 auto;
+      border-radius: 10px;
+      max-width: 300px;
+      width: 90%;
+    }
+    h1 {
+      text-align: center;
+      font-size: 20px;
+      margin: 20px 0;
+      color: #333;
+    }
+    .price {
+      color: red;
+      text-align: right;
+      font-size: 36px;
+      margin: 10px 0;
+    }
+    .code {
+      color: red;
+      text-align: right;
+      font-size: 28px;
+      margin: 0;
+    }
+    .note {
+      color: rgb(221, 15, 240);
+      text-align: right;
+      font-size: 24px;
+      margin: 5px 0 20px;
+    }
+    .order-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 25px;
+      font-size: 20px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .order-btn:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <img src="muttonbiriyani.jpg" alt="mutton biriyani">
+
+  <h1>
+  Mutton Biryani is a rich and hearty dish where tender mutton pieces are marinated in a blend of spices and slow-cooked with basmati rice. Infused with fragrant spices like saffron, cloves, and cinnamon, every bite offers a burst of savory flavors. Perfectly paired with cooling raita or a tangy salad, it’s a true indulgence for meat lovers!
+  </h1>
+
+  <p class="price">₹190</p>
+  <p class="code">Your Food Code: <strong>43498</strong></p>
+  <p class="note">Please note it down</p>
+
+  <!-- Moved code ABOVE the button -->
+  <input type="button" value="Order Now" class="order-btn" onclick="window.location.href='https://forms.gle/atWNmqc6E7Lv8zuC6'">
+</body>
+</html>
